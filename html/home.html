@@ -1,0 +1,189 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bus Booking App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        background: #f9f5ff;
+        color: #333;
+      }
+
+      /* Navbar */
+      nav {
+        background: #ffffff;
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 40px;
+        align-items: center;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      nav h1 {
+        color: #8a2be2;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 25px;
+      }
+
+      nav ul li {
+        cursor: pointer;
+        color: #555;
+        transition: 0.3s;
+      }
+
+      nav ul li:hover {
+        color: #ff69b4;
+      }
+
+      /* Hero Section */
+      .hero {
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: linear-gradient(135deg, #f3e8ff, #ffe6f2);
+      }
+
+      .hero h2 {
+        font-size: 40px;
+        color: #8a2be2;
+      }
+
+      .hero p {
+        margin-top: 15px;
+        color: #666;
+      }
+
+      .hero button {
+        margin-top: 20px;
+        padding: 12px 25px;
+        border: none;
+        background: #8a2be2;
+        color: white;
+        cursor: pointer;
+        border-radius: 6px;
+        transition: 0.3s;
+      }
+
+      .hero button:hover {
+        background: #ff69b4;
+      }
+
+      /* Features Section */
+      .features {
+        padding: 50px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 25px;
+      }
+
+      .card {
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 12px;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card h3 {
+        color: #8a2be2;
+        margin-bottom: 10px;
+      }
+
+      .card p {
+        color: #666;
+      }
+
+      /* Footer */
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #ffffff;
+        margin-top: 30px;
+        color: #777;
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+      }
+      nav a {
+        text-decoration: none;
+        color: inherit;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+
+    <nav>
+      <h1>BusGo</h1>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/bus">Buses</a></li>
+        <li><a href="/book">Bookings</a></li>
+        <li><a href="/payment">Payments</a></li>
+        <li><a href="/user">Users</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+      <div>
+        <h2>Book Your Bus Tickets Easily</h2>
+        <p>Fast, secure, and comfortable travel experience</p>
+        <button>Book Now</button>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+
+    <section class="features">
+      <div class="card">
+        <h3>🚌 Bus Table</h3>
+        <p>Manage all available buses and seats</p>
+      </div>
+
+      ```
+      <div class="card">
+        <h3>📖 Booking</h3>
+        <p>Book tickets quickly and efficiently</p>
+      </div>
+
+      <div class="card">
+        <h3>💳 Payment</h3>
+        <p>Secure payment system integration</p>
+      </div>
+
+      <div class="card">
+        <h3>👤 Users</h3>
+        <p>Manage user accounts and profiles</p>
+      </div>
+      ```
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+      <p>© 2026 BusGo | All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
