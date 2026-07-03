@@ -19,7 +19,7 @@ const connection = mysql.createConnection({
     return;
   }
 
-  console.log("connection had been created");
+  // console.log("connection had been created");
 
   // const createQuery = `create table newstudent(
   // id int auto_increment primary key,
@@ -34,7 +34,7 @@ const connection = mysql.createConnection({
       return;
     }
 
-    console.log("book bus table created");
+    // console.log("book bus table created");
   });
 
   connection.execute(busTable, (err) => {
@@ -44,7 +44,7 @@ const connection = mysql.createConnection({
       return;
     }
 
-    console.log("book bus table created");
+    // console.log("book bus table created");
   });
 
   connection.execute(paymentTable, (err) => {
@@ -54,7 +54,7 @@ const connection = mysql.createConnection({
       return;
     }
 
-    console.log("book bus table created");
+    // console.log("book bus table created");
   });
 
   connection.execute(userTable, (err) => {
@@ -64,7 +64,7 @@ const connection = mysql.createConnection({
       return;
     }
 
-    console.log("book bus table created");
+    // console.log("book bus table created");
   });
 
 });

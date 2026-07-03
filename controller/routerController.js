@@ -53,3 +53,16 @@ export const deleteUser = (req,res) => {
     res.status(200).send(`user with id ${id} is deleted`);
   })
 }
+
+export const getAllUsers = (req,res) =>{ 
+  const query = `select * from userTable`;
+
+  db.execute(query,(err,result)=>{
+    if(err){
+      res.status(500).send(err.message);
+      return;
+    }
+
+    res.status(200).send(result);
+  })
+}
